@@ -624,6 +624,11 @@ dependencies = [
     { name = "torch" },
 ]
 
+[package.dev-dependencies]
+dev = [
+    { name = "ipykernel" },
+]
+
 [package.metadata]
 requires-dist = [
     { name = "ipykernel", specifier = ">=7.4.0" },
@@ -631,6 +636,9 @@ requires-dist = [
     { name = "numpy", specifier = ">=2.5.5" },
     { name = "torch", specifier = ">=2.6" },
 ]
+
+[package.metadata.requires-dev]
+dev = [{ name = "ipykernel", specifier = ">=7.4.0" }]
 
 [[package]]
 name = "markupsafe"
