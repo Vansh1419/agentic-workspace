@@ -1,0 +1,5 @@
+ipykernel
+numpy
+matplotlib
+graphviz
+torch>=2.6
