@@ -1,0 +1,3 @@
+ipykernel
+regex
+tiktoken
