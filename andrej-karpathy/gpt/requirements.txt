@@ -1,0 +1,5 @@
+ipykernel
+transformers
+torch>=2.6
+matplotlib
+pypdf
