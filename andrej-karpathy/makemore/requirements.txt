@@ -1,0 +1,4 @@
+ipykernel
+torch>=2.6
+matplotlib
+numpy
